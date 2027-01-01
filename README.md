@@ -5,4 +5,4 @@ Et 3D-matematikspil i browseren, lavet af Lara. Man styrer en lille pindemand ge
 
 Hele spillet ligger i `index.html`. Start det lokalt med `python3 -m http.server 8124`, og åbn http://localhost:8124.
 
-Kapitel 1 (Labyrinten), kapitel 2 (Flugten på dragen) og kapitel 3 (Den store regneduel) er færdige. Kapitel 4, hvor nøglen skal bruges, mangler.
+Kapitel 1 (Labyrinten), kapitel 2 (Flugten på dragen), kapitel 3 (Den store regneduel) og kapitel 4 (Krystallen i mørket) er færdige. I Laras butik kan man bruge sine point på pynt og danse.
