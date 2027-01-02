@@ -1,0 +1,26 @@
+# Malerierne
+
+Alle billeder er fra Wikimedia Commons og er markeret som public domain. De er beskåret til spillets ramme.
+
+- `00.jpg`: Julius Adam, "Julius Adam dJ Vier Kätzchen und ein Igel.jpg"
+- `01.jpg`: Julius Adam, "Three Kittens on a Sheet of Music.jpg"
+- `02.jpg`: Julius Adam, "Tre Micetti.jpg"
+- `03.jpg`: Julius Adam, "Famiglia di Gatti.jpg"
+- `04.jpg`: Henriëtte Ronner-Knip, "Henriette ronner knip globetrotters.jpg"
+- `05.jpg`: Henriëtte Ronner-Knip, "Henriette ronner-knip making music.jpg"
+- `06.jpg`: Carl Reichert, "Carl Reichert Mäuse.jpg"
+- `07.jpg`: Albert Anker, "Albert Anker - Eine Maus mit einer Erdnuss.jpg"
+- `08.jpg`: John Sherrin, "Coniglietti.jpg"
+- `09.jpg`: Charles Burton Barber, "Charles Burton Barber (1845-94) - A Family of Pugs - RCIN 403587 - Royal Collection.jpg"
+- `10.jpg`: Charles Burton Barber, "Charles Burton Barber (1845-94) - "Snowball", "Marco" ^ "Janey" - RCIN 403573 - Royal Collection.jpg"
+- `11.jpg`: Adolf Mackeprang, "Adolf Mackeprang - Vixen med hvalp på kanten af skoven.jpg"
+- `12.jpg`: Julius Adam, "Julius Adam Hasen und Zicklein am Gatter.jpg"
+- `13.jpg`: Charles van den Eycken, "Charles Van den Eycken - Budding artists.jpg"
+- `14.jpg`: Charles van den Eycken, "Charles van den Eycken - Playtime.jpeg"
+- `15.jpg`: Carl Reichert, "Carl Reichert Vier Grazien.jpg"
+- `16.jpg`: Adolf Mackeprang, "Adolf Mackeprang - To ræve (1874).jpg"
+- `17.jpg`: Anton Weinberger, "Anton Weinberger Zwei Hasen in Schnee.jpg"
+- `18.jpg`: Carl Franz Gruber, "Carl Franz Gruber Hase in Landschaft.jpg"
+- `19.jpg`: Ukendt (1895), "Guinea pigs and chick - Lustiges Völkchen (1895).jpg"
+- `20.jpg`: Charles Burton Barber, "Charles Burton Barber (1845-94) - "Sharp" - RCIN 408976 - Royal Collection.jpg"
+- `21.jpg`: Adolf Mackeprang, "Adolf Mackeprang - Råvildt i skovbrynet.png"
